@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head Iconic Technology in West midlands>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Last Compiled and Minified -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/bootstrap
+    .min.css" rel="stylesheet">
+    <title>Innovation Website to anticipate</title>
+    </head>
+<html>
+<body>
+    <h1>Knowledge to perform</h1>
+    <h1 style="background-color: greenyellow;">This is heading one</h1>
+    <p> style="<front-arial; color:orange; front_size:90px;:>Aqoon ba awr lagu raray reerna doog ku gaadhaa</p>
+<body style="background-color:rgba(0, 255, 34, 0.685);">
+<h1 style="background-color:rgba(0, 255, 170, 0.678);">Target to tackle</h1>
+<h2 style="text-align: center;">This is my first website I developed</h2>
+<h3 style="text-align: center;">This my first pragraph</h3>
+<h3 style="text-align: left;">That is my best words I wrote in this website</h3>
+<br> 
+<form action="div.html"method="get">
+    <label>First name:</label><br>
+    <input type="text"name="Fname"><br>
+    <label>Lname:</label><br>
+    <input type="text"name="lname"><br>
+    <label>username:</label><br>
+    <input type="text"username="username"><br>
+    <label>email:</label><br>
+    <input type="text"email="email"><br>
+    <label>password:</label><br>
+    <input type="password"password="password"><br>
+    <label>password_confirmation:</label><br>
+    <input type="Password"password="password"><br>
+    <label>Phone number:</label><br>
+    <input type="number"phone number="phone number"><br>
+    <label>checkbox:</label><br>
+    <input type="checkbox"chechbox="checkbox"><br>
+    <label>submit:</label><br>
+    <input type="submit"submit="submit"><br>
+    <label>Registration:</label><br>
+    <input type="Registration"Registration="Registration"><br>
+    <input type="radio"name="sex"value="male">Male<br>
+    <input type="radio"name="sex"value="female">Female<br>
+    </form>
+   Changing Front(Front Name,Color & size)
+Try:
+  
+   <!-- Last Compiled Javascript -->
+   <script src="https://cdn.jsdlivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+   <br>
+   <a href="https://cdn.pixabay.com/photo/2022/09/20/05/47/organization-chart-7467090_640.png">Click here</a>
+   <br.
+   <a href="https://cdn.pixabay.com/photo/2021/11/09/06/06/icon-6780715_640.jpg">Click here</a>
+   <br>
+   <a href="https://cdn.pixabay.com/photo/2015/11/03/09/20/network-1020330_640.jpg">Click here</a>
+   <br>
+</body>
+</html>
+<!DOCTYPE>
